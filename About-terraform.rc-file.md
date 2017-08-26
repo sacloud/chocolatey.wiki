@@ -44,7 +44,7 @@ Warning messages are displayed without automatic deletion.
 
  Please Check GitHub Page!
 
- https://github.com/sacloud/chocolatey/wiki
+ https://github.com/sacloud/chocolatey/wiki/About-terraform.rc-file
 
  ***************************************
 
@@ -97,7 +97,7 @@ Chocolateyでの配信バージョン "Ver.0.11.0.2"より、
 
  Please Check GitHub Page!
 
- https://github.com/sacloud/chocolatey/wiki
+ https://github.com/sacloud/chocolatey/wiki/About-terraform.rc-file
 
  ***************************************
 
