@@ -8,7 +8,7 @@ I added the definition of sakuracloud in that file.
 
 However, from the update of Terraform v0.10.0,  
 By having this terraform.rc file,  
-** In terraform init ** plugin is not loaded correctly **  
+In terraform init **plugin is not loaded correctly**  
 It turned out to occur.
 
 Ref. [Terraform v0.10.0 3rd party plugin location incorrectly stated #15705](https://github.com/hashicorp/terraform/issues/15705)
