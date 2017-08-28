@@ -24,7 +24,7 @@ We changed to check contents and automatically delete it.
 However, if there are definitions other than "terraform-provider-sakuracloud"  
 Warning messages are displayed without automatic deletion.
 
-```PowerShell
+```text
 
 ************ W A R N I N G ************
 
@@ -77,7 +77,7 @@ Chocolateyでの配信バージョン "Ver.0.11.0.2"より、
 ただし、"terraform-provider-sakuracloud"以外の定義が存在する場合には、  
 自動削除せず警告メッセージを表示しています。  
 
-```PowerShell
+```text
 
 ************ W A R N I N G ************
 
